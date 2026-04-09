@@ -1,0 +1,20 @@
+import { Metadata } from 'next'
+import { RegisterClient } from './client'
+import { Suspense } from 'react'
+
+export const metadata: Metadata = {
+  title: 'Register | OpenAutomate',
+  description: 'Create a new account on OpenAutomate',
+}
+
+export default function RegisterPage() {
+  return (
+    <>
+      <div className="container flex-1 flex items-center justify-center py-12">
+        <Suspense>
+          <RegisterClient />
+        </Suspense>
+      </div>
+    </>
+  )
+}
